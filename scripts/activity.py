@@ -1,10 +1,17 @@
 """Render the last 26 complete Sunday-Saturday weeks from the public calendar."""
 from datetime import date, timedelta
 from pathlib import Path
+import json
+import os
 import re
 from urllib.request import urlopen
 
-with urlopen("https://github.com/users/C1131-G/contributions", timeout=25) as response:
+owner = os.environ.get("GITHUB_REPOSITORY_OWNER")
+if not owner:
+    # The numeric account ID remains stable across username changes.
+    with urlopen("https://api.github.com/user/244486120", timeout=25) as response:
+        owner = json.load(response)["login"]
+with urlopen(f"https://github.com/users/{owner}/contributions", timeout=25) as response:
     page = response.read().decode()
 days = dict(re.findall(r'data-date="([0-9-]+)" id="([^"]+)"', page))
 counts = dict(re.findall(r'<tool-tip [^>]*for="([^"]+)"[^>]*>(No|[0-9,]+) contributions? on', page))
