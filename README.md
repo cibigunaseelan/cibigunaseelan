@@ -1,27 +1,21 @@
 ![Cibi Gunaseelan — Full-Stack Engineer & Product Builder](./assets/banner.png)
 
-I'm Cibi, a full-stack engineer and product builder based in **Coimbatore, India**. I build web, desktop, and mobile apps, both independently and for freelance clients.
+I’m Cibi, a full-stack engineer based in **Coimbatore, India**. I build web, desktop and mobile apps for clients and for my own projects.
 
-I started in quality engineering and moved into test automation before becoming a full-stack engineer. That background shapes how I build software. When an athlete logs a training session, for example, the app should save it even if the connection drops. That's why I built my training log around a local SQLite database.
+I started in quality engineering and test automation. That experience still shapes how I build software, especially when someone needs to keep working without a reliable connection.
 
-### What I build
+## What I build
 
-- **Web** &middot; React and Next.js applications in TypeScript.
-- **Desktop** &middot; Offline-first Electron apps with SQLite, and native tools in Rust.
-- **Mobile** &middot; Cross-platform apps with React Native and native Android apps with Kotlin and Jetpack Compose.
+**[SSAIT Athlete360](https://github.com/cibigunaseelan/AthleteHub) · Offline training log**
 
-### Education
+Athletes and coaches can record a session without an account or an internet connection. The Windows app runs Next.js inside Electron and saves the training log locally in SQLite.
 
-- **BCA** &middot; Alagappa University, Distance Education (2021&ndash;2024)
-- **Diploma in Mechanical Engineering** &middot; Government Polytechnic College, Coimbatore (2014&ndash;2018)
-- **Higher Secondary** &middot; PSG Sarvajana Higher Secondary School, Coimbatore (2012&ndash;2014)
+**[Quiver](https://github.com/cibigunaseelan/Quiver) · Scoring and performance tracking**
 
-### GitHub activity
+Scorers enter results on Android or iOS. Coaches review them on a Windows dashboard. I built the mobile app with React Native and Expo, the dashboard with Next.js and Electron, and connected both through Supabase.
 
-![Weekly GitHub contributions over the last 26 complete weeks](./assets/activity.svg)
+I also build web apps with **React and TypeScript**, native Android apps with **Kotlin and Jetpack Compose**, and desktop tools with **Rust**.
 
-### Get in touch
+## Get in touch
 
-For freelance work, collaborations, or a conversation about software, [email me](mailto:cibiccf437@gmail.com).
-
-[LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) &middot; [X / @cibigunaseelan](https://x.com/cibigunaseelan)
+Have a project in mind? [Email me](mailto:cibiccf437@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) or [X](https://x.com/cibigunaseelan).
