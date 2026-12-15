@@ -15,7 +15,7 @@ I spent a year each in test automation, frontend engineering, and full-stack dev
 
 ### GitHub activity
 
-[![Weekly GitHub contributions from June 14 to December 12, 2026](./assets/activity.svg)](https://github.com/C1131-G?tab=overview)
+[![Weekly GitHub contributions over the last 26 complete weeks](./assets/activity.svg)](https://github.com/C1131-G?tab=overview)
 
 ### Get in touch
 
