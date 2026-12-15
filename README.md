@@ -21,4 +21,4 @@ I spent a year each in test automation, frontend engineering, and full-stack dev
 
 For freelance work, collaborations, or a conversation about product design, [email me](mailto:cibiccf437@gmail.com).
 
-[LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) &middot; [X / @C1131_twt](https://x.com/C1131_twt)
+[LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) &middot; [X / @cibigunaseelan](https://x.com/cibigunaseelan)
