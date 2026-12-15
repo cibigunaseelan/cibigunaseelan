@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Cibi Gunaseelan &mdash; Software Engineer &amp; Product Builder">
+  <img src="./assets/header-light.svg" width="100%" alt="Cibi Gunaseelan &mdash; Full-Stack Engineer &amp; Product Builder">
 </picture>
 
-I'm Cibi, a software engineer based in **Coimbatore, India**. As a product designer, I use AI to explore ideas, prototype interfaces, and turn them into working software.
+I'm Cibi, a full-stack engineer based in **Coimbatore, India**. As a product designer, I use AI to explore ideas, prototype interfaces, and turn them into working software.
 
 I spent a year each in test automation, frontend engineering, and full-stack development. Freelance work has taken me across web, desktop, and mobile. I still think like a tester when I design a feature. What happens when the connection drops or someone closes the app halfway through?
 
