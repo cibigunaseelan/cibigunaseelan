@@ -11,18 +11,17 @@
   <a href="https://x.com/cibigunaseelan">X</a>
 </p>
 
-## I still think like a tester
+## How I work
 
-I studied mechanical engineering and started my career in quality engineering. Later, I automated software tests and moved into full-stack development. When I build a feature, I still start by looking for ways it could fail.
+I started in mechanical engineering, moved into quality engineering and test automation, and now work across the full stack. I still think like a tester, especially when someone hits **Save**.
 
-**If the connection drops halfway through, what happens to the work you just did?**
+If the connection drops, I want the app to keep the draft, show what’s still pending and let the user retry without creating a duplicate.
 
-## What I’ve built
+## What I’m exploring
 
-| Project | How it works |
-| :--- | :--- |
-| **[SSAIT Athlete360](https://github.com/cibigunaseelan/AthleteHub)** | Athletes and coaches log training sessions on Windows without signing in or going online. Electron runs the Next.js app locally and SQLite stores the records. |
-| **[Quiver](https://github.com/cibigunaseelan/Quiver)** | Scorers enter results on Android and iOS with React Native. Coaches follow the scores on a Windows dashboard. Supabase connects the two apps. |
+- **Offline-first apps** — Which parts of a workflow can run entirely on the device?
+- **Cross-platform interfaces** — What should stay consistent between a phone and a desktop, and what deserves a different design?
+- **AI-assisted prototyping** — I use AI to try different layouts and user flows before committing to an implementation.
 
 ## My toolkit
 
@@ -35,5 +34,5 @@ I studied mechanical engineering and started my career in quality engineering. L
 
 <p align="center">
   <strong>Have a freelance project in mind?</strong><br>
-  <a href="mailto:cibiccf437@gmail.com">Tell me what you’re building</a> and where you’re stuck.
+  <a href="mailto:cibiccf437@gmail.com">Tell me what you’re building</a> and who it’s for.
 </p>
