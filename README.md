@@ -17,4 +17,4 @@ I studied mechanical engineering and started my career in quality engineering. I
 
 I work with clients on new applications and improvements to existing software. I use AI to prototype alternative layouts and workflows early, while it’s still easy to change direction.
 
-[Email me](mailto:cibiccf437@gmail.com) about a project or connect on [LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) or [X](https://x.com/cibigunaseelan).
+[Email me](mailto:cibigunaseelan@gmail.com) about a project or connect on [LinkedIn](https://www.linkedin.com/in/cibi-gunaseelan-53997039a/) or [X](https://x.com/cibigunaseelan).
