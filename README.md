@@ -2,7 +2,7 @@
   <img src="./assets/banner.png" width="100%" alt="Cibi Gunaseelan — Full-Stack Engineer &amp; Product Builder">
 </p>
 
-<h3 align="center">Hi, I’m Cibi. I build software for the web, desktop and mobile.</h3>
+<h3 align="center">I build apps that keep working when the Wi-Fi doesn’t.</h3>
 
 <p align="center">
   Coimbatore, India &nbsp; · &nbsp;
@@ -11,19 +11,23 @@
   <a href="https://x.com/cibigunaseelan">X</a>
 </p>
 
-## How I work
+I’m **Cibi**, a full-stack engineer building web, desktop and mobile apps. My path into software took me from mechanical engineering through quality control and test automation. I still think like a tester.
 
-I started in mechanical engineering, moved into quality engineering and test automation, and now work across the full stack. I still think like a tester, especially when someone hits **Save**.
+### My favourite test for a Save button
 
-If the connection drops, I want the app to keep the draft, show what’s still pending and let the user retry without creating a duplicate.
+Turn on airplane mode. Tap **Save** twice. Close the app. Open it again, then reconnect.
 
-## What I’m exploring
+I want to see my work right away, know whether it’s backed up and find exactly one copy when the connection returns.
 
-- **Offline-first apps** — Which parts of a workflow can run entirely on the device?
-- **Cross-platform interfaces** — What should stay consistent between a phone and a desktop, and what deserves a different design?
-- **AI-assisted prototyping** — I use AI to try different layouts and user flows before committing to an implementation.
+![A draft is saved locally, queued while offline and synced once after reconnecting.](./assets/save-flow.svg)
 
-## My toolkit
+### What I’m exploring
+
+- **Offline sync** — When two devices edit the same record offline, how can the app preserve both changes?
+- **Cross-platform design** — How should the same task change when you swap a keyboard for a touchscreen?
+- **AI-assisted development** — I use AI to compare interface ideas, including what people see when a save fails.
+
+### My toolkit
 
 | Area | Tools |
 | :--- | :--- |
@@ -33,6 +37,6 @@ If the connection drops, I want the app to keep the draft, show what’s still p
 | Data | ![SQLite](./assets/stack/SQLite.svg) ![PostgreSQL](./assets/stack/PostgreSQL.svg) ![Supabase](./assets/stack/Supabase.svg) |
 
 <p align="center">
-  <strong>Have a freelance project in mind?</strong><br>
-  <a href="mailto:cibiccf437@gmail.com">Tell me what you’re building</a> and who it’s for.
+  <strong>Need a web, desktop or mobile app?</strong><br>
+  <a href="mailto:cibiccf437@gmail.com">Email me about freelance work</a> or <a href="https://www.linkedin.com/in/cibi-gunaseelan-53997039a/">connect on LinkedIn</a>.
 </p>
