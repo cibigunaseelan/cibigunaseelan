@@ -2,7 +2,7 @@
   <img src="./assets/banner.png" width="100%" alt="Cibi Gunaseelan — Full-Stack Engineer &amp; Product Builder">
 </p>
 
-I’m **Cibi Gunaseelan**, a full-stack engineer based in **Coimbatore, India**. I build web, desktop and mobile applications, from the first interface prototype to the APIs and databases behind it.
+I’m **Cibi Gunaseelan**, a full-stack engineer based in **India** and open to remote work. I build web, desktop and mobile applications, from the first interface prototype to the APIs and databases behind it.
 
 I studied mechanical engineering and started my career in quality engineering. I moved into software through test automation, then worked in frontend and full-stack development. I still use test cases to shape a feature before I write it, especially around incomplete data, interrupted connections and repeated requests.
 
